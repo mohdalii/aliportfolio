@@ -10,7 +10,7 @@ const ABOUT_CARDS = [
   {
     icon: GraduationCap,
     title: 'Education',
-    body: 'B.Tech in Computer Science & Engineering. Coursework in algorithms, DBMS, AI, and distributed systems.',
+    body: 'B.Tech in Computer Science & Engineering, graduating April 2027. Coursework in algorithms, DBMS, AI, and distributed systems.',
     accent: 'royal' as const,
     glow: 'from-royal-500/25 to-royal-700/10',
   },
