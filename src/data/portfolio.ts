@@ -92,25 +92,40 @@ export const SKILLS = [
 
 export const PROJECTS = [
   {
-    id: 'ai-floor-plan-generator',
-    title: 'Automated AI Floor Plan Generator',
-    subtitle: 'Featured Project',
+    id: 'ai-floor-planner',
+    title: 'AI Floor Planner',
+    subtitle: 'Featured Project · Aug – Nov 2026',
     description:
-      'An AI-powered system that generates 2D residential floor plans and exports production-ready DXF files for AutoCAD, trained on a 17,000-sample residential floor plan dataset.',
+      'A full-stack app that turns a room list and plot size into a buildable residential floor plan, using a transformer trained on 17,000 real plans and checks against NBC 2016 minimum room sizes.',
     longDescription:
-      'The Automated AI Floor Plan Generator takes a design brief (room count, area, style) and produces a valid 2D room layout. scikit-learn regression models handle room placement and sizing, trained on aggregate statistics (room frequency, adjacency, size ratios) mined from a 17,000-plan residential dataset. A FastAPI backend orchestrates inference and persistence, exports the generated geometry to production-ready DXF files via ezdxf for direct use in AutoCAD, and serves a React client for building and reviewing plans.',
-    tags: ['Python', 'FastAPI', 'scikit-learn', 'React', 'ezdxf', 'DXF Export', 'Pandas', 'NumPy'],
+      'You choose the rooms and a plot size, and the app returns a complete plan with walls, doors and windows. A PyTorch transformer (463k parameters) trained on 17,000 real residential plans proposes where the rooms go, then a rule-based solver and a simulated-annealing planner refine that into a layout checked against NBC 2016 minimum room sizes. 223 of 228 tested room combinations pass every check. Plans can be edited by hand with undo/redo, viewed as a furnished 3D model in Three.js, exported as DXF for AutoCAD, and priced with a cost estimate. The React client talks to a Node.js and Express API that handles JWT accounts and saved plans in MongoDB, while a FastAPI service generates the plans.',
+    tags: ['Python', 'PyTorch', 'FastAPI', 'React', 'Node.js', 'Express', 'MongoDB', 'Three.js'],
     github: 'https://github.com/mohdalii/AI_Floor_Planner',
     demo: '',
     featured: true,
   },
   {
+    id: 'floor-plan-generator-autocad',
+    title: 'Automated 2D & 3D Floor Plan Generator with AutoCAD Integration',
+    subtitle: 'Team of four · Feb – Nov 2026',
+    description:
+      'A full-stack AI platform that generates optimized 2D residential floor plans, turns them into real-time 3D, and syncs drawings with AutoCAD through a C# .NET plugin.',
+    longDescription:
+      'Built in a four-member team, this platform generates optimized 2D residential floor plans from user-defined constraints using a custom room allocation and adjacency algorithm. The 2D layouts are converted into real-time 3D floor plans with Three.js, and a C# .NET AutoCAD plugin keeps CAD drawings in sync with the web app through DXF processing. XGBoost and Linear Regression models estimate construction costs from layout characteristics, built-up area and structural parameters.',
+    tags: ['Python', 'React', 'FastAPI', 'C# .NET', 'Three.js', 'XGBoost'],
+    github: '',
+    demo: '',
+    featured: false,
+  },
+  {
     id: 'student-management-system',
     title: 'Student Management System',
-    subtitle: 'Full-stack admin & student portal',
+    subtitle: 'Admin & student portals · Jul – Aug 2026',
     description:
-      'A role-based student management system with separate admin and student dashboards — attendance tracking, fee management, course enrollment, results, timetables, and CSV/PDF report exports.',
-    tags: ['PHP', 'MySQL', 'JavaScript', 'CSS'],
+      'A role-based web app with separate admin and student portals covering student records, courses, attendance, fees and results, with PDF/CSV report export.',
+    longDescription:
+      'A role-based web application with separate Admin and Student portals, session-based authentication, bcrypt password hashing, and an admin approval workflow for new student registrations. It includes modules for student records, courses, attendance, fees and results, with PDF and CSV report export, on a MySQL schema of 8 related tables with foreign keys and indexes.',
+    tags: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Dompdf'],
     github: 'https://github.com/mohdalii/student_management',
     demo: '',
     featured: false,
@@ -148,16 +163,28 @@ export const TIMELINE = [
     description: 'Completed industry certifications in full stack development and AI foundations.',
   },
   {
-    year: '2024',
-    title: 'AI Floor Plan Generator — Featured Build',
-    type: 'projects',
-    description: 'Designed and built the Automated AI Floor Plan Generator, integrating ML-based room layout with DXF export for AutoCAD.',
-  },
-  {
     year: '2025',
     title: 'AI Engineer & Open Source Contributor',
     type: 'journey',
     description: 'Continuing to build at the intersection of AI, web, and design systems.',
+  },
+  {
+    year: 'Feb 2026',
+    title: '2D & 3D Floor Plan Generator with AutoCAD',
+    type: 'projects',
+    description: 'Started a four-member team project: 2D plan generation, a Three.js 3D view, and a C# .NET AutoCAD plugin.',
+  },
+  {
+    year: 'Jul 2026',
+    title: 'Student Management System',
+    type: 'projects',
+    description: 'Built a PHP and MySQL web app with separate admin and student portals and PDF/CSV reports.',
+  },
+  {
+    year: 'Aug 2026',
+    title: 'AI Floor Planner',
+    type: 'projects',
+    description: 'Started the AI Floor Planner, training a transformer on 17,000 real plans to generate buildable layouts.',
   },
 ];
 
@@ -185,9 +212,9 @@ export const CERTIFICATIONS = [
 export const EXPERIENCE = [
   {
     role: 'AI Engineer (Project Lead)',
-    org: 'Automated AI Floor Plan Generator',
-    period: '2024 — 2025',
-    description: 'Led end-to-end architecture: scikit-learn room-layout models, a FastAPI backend, and DXF export for AutoCAD.',
+    org: 'Automated 2D & 3D Floor Plan Generator',
+    period: 'Feb 2026 — Nov 2026',
+    description: 'Worked in a four-member team on 2D plan generation, real-time 3D views in Three.js, a C# .NET AutoCAD plugin with DXF sync, and construction cost models.',
   },
   {
     role: 'Full Stack Developer',

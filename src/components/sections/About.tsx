@@ -24,7 +24,7 @@ const ABOUT_CARDS = [
   {
     icon: Award,
     title: 'Experience',
-    body: 'Led the AI Floor Plan Generator and shipped multiple full-stack applications end-to-end.',
+    body: 'Built the AI Floor Planner, a team 2D/3D floor plan platform with AutoCAD integration, and a Student Management System.',
     accent: 'purple' as const,
     glow: 'from-accent-purple/25 to-royal-500/10',
   },

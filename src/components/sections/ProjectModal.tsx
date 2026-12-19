@@ -52,12 +52,14 @@ export function ProjectModal({ id, onClose }: { id: string | null; onClose: () =
             </div>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href={project.github}
-                className="btn-glass inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm text-fg"
-              >
-                <Github size={16} /> GitHub
-              </a>
+              {project.github && (
+                <a
+                  href={project.github}
+                  className="btn-glass inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm text-fg"
+                >
+                  <Github size={16} /> GitHub
+                </a>
+              )}
               {project.demo && (
                 <a
                   href={project.demo}
