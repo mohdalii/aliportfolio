@@ -24,7 +24,7 @@ export const SOCIALS = [
 ];
 
 export const STATS = [
-  { label: 'CGPA', value: 7.2, suffix: '', decimals: 1 },
+  { label: 'CGPA', value: 7.14, suffix: '', decimals: 2 },
   { label: 'Projects Built', value: 3, suffix: '+' },
   { label: 'Technologies', value: 26, suffix: '+' },
   { label: 'Years Learning', value: 4, suffix: '+' },
