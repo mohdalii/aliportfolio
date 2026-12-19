@@ -145,16 +145,16 @@ export const PROJECTS = [
 
 export const TIMELINE = [
   {
-    year: '2021',
-    title: 'Started Computer Science Engineering',
-    type: 'education',
-    description: 'Began undergraduate studies in Computer Science & Engineering. Fell in love with algorithms and systems.',
-  },
-  {
     year: '2022',
     title: 'First Full Stack Projects',
     type: 'projects',
     description: 'Shipped React + Node applications and started exploring machine learning on the side.',
+  },
+  {
+    year: 'Sep 2023',
+    title: 'Started Computer Science Engineering',
+    type: 'education',
+    description: 'Began undergraduate studies in Computer Science & Engineering. Fell in love with algorithms and systems.',
   },
   {
     year: '2023',
