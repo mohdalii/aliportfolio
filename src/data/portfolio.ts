@@ -28,7 +28,7 @@ export const STATS = [
   { label: 'Projects Built', value: 3, suffix: '+' },
   { label: 'Technologies', value: 26, suffix: '+' },
   { label: 'Years Learning', value: 4, suffix: '+' },
-  { label: 'Certifications', value: 4, suffix: '' },
+  { label: 'Certifications', value: 3, suffix: '' },
 ];
 
 export const SKILLS = [
@@ -157,12 +157,6 @@ export const TIMELINE = [
     description: 'Began undergraduate studies in Computer Science & Engineering. Fell in love with algorithms and systems.',
   },
   {
-    year: '2023',
-    title: 'Infosys Springboard & NPTEL Certifications',
-    type: 'certifications',
-    description: 'Completed industry certifications in full stack development and AI foundations.',
-  },
-  {
     year: '2025',
     title: 'AI Engineer & Open Source Contributor',
     type: 'journey',
@@ -173,6 +167,12 @@ export const TIMELINE = [
     title: '2D & 3D Floor Plan Generator with AutoCAD',
     type: 'projects',
     description: 'Started a four-member team project: 2D plan generation, a Three.js 3D view, and a C# .NET AutoCAD plugin.',
+  },
+  {
+    year: 'Apr 2026',
+    title: 'Infosys Springboard & NPTEL Certifications',
+    type: 'certifications',
+    description: 'Completed Introduction to Cloud Computing (Infosys Springboard) and Data Mining (NPTEL, IIT Kharagpur).',
   },
   {
     year: 'Jul 2026',
@@ -190,28 +190,28 @@ export const TIMELINE = [
 
 export const CERTIFICATIONS = [
   {
-    title: 'Infosys Springboard',
-    issuer: 'Infosys',
-    description: 'Full Stack Development & industry-ready software engineering foundations.',
-    icon: 'code',
+    title: 'Introduction to Cloud Computing',
+    issuer: 'Infosys Springboard · Apr 2026',
+    description: 'Online course on the foundations of cloud computing.',
+    icon: 'cloud',
   },
   {
-    title: 'NPTEL — IIT Kharagpur',
-    issuer: 'NPTEL',
-    description: 'Machine Learning & Data Mining certification with elite grade.',
+    title: 'Data Mining',
+    issuer: 'NPTEL, IIT Kharagpur · Jan – Mar 2026',
+    description: 'NPTEL certification course in data mining.',
     icon: 'brain',
   },
   {
-    title: 'Spring Boot Workshop',
-    issuer: 'Workshop',
-    description: 'Backend microservices with Spring Boot, REST APIs, and JPA.',
+    title: 'Data-Driven Product Backends',
+    issuer: 'Workshop, MITE · May 2025',
+    description: 'Workshop on developing data-driven product backends with Java, Spring Boot and SQL.',
     icon: 'server',
   },
 ];
 
 export const EXPERIENCE = [
   {
-    role: 'AI Engineer (Project Lead)',
+    role: 'AI Engineer (Team of Four)',
     org: 'Automated 2D & 3D Floor Plan Generator',
     period: 'Feb 2026 — Nov 2026',
     description: 'Worked in a four-member team on 2D plan generation, real-time 3D views in Three.js, a C# .NET AutoCAD plugin with DXF sync, and construction cost models.',

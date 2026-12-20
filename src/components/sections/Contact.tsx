@@ -26,7 +26,7 @@ const SOCIAL_HOVER: Record<string, string> = {
 };
 
 export function Contact() {
-  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'email-app' | 'error'>('idle');
   const {
     register,
     handleSubmit,
@@ -43,7 +43,13 @@ export function Contact() {
       if (serviceId && templateId && publicKey) {
         await emailjs.send(serviceId, templateId, { from_name: data.name, from_email: data.email, message: data.message }, publicKey);
       } else {
-        await new Promise((r) => setTimeout(r, 900));
+        // No EmailJS keys: hand the message to the visitor's own email app. The
+        // form keeps its text, since we can't tell whether they pressed send.
+        const subject = encodeURIComponent(`Portfolio message from ${data.name}`);
+        const body = encodeURIComponent(`${data.message}\n\n${data.name}\n${data.email}`);
+        window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
+        setStatus('email-app');
+        return;
       }
       setStatus('success');
       reset();
@@ -96,6 +102,18 @@ export function Contact() {
                       className="flex items-center gap-1.5 text-sm text-emerald-400"
                     >
                       <CheckCircle2 size={16} /> Message sent!
+                    </motion.span>
+                  )}
+                  {status === 'email-app' && (
+                    <motion.span
+                      initial={{ opacity: 0, x: -10 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      exit={{ opacity: 0 }}
+                      role="status"
+                      className="text-sm text-muted"
+                    >
+                      Press send in your email app to finish. Nothing opened? Write to{' '}
+                      <a href={`mailto:${PROFILE.email}`} className="text-fg underline">{PROFILE.email}</a>
                     </motion.span>
                   )}
                   {status === 'error' && (

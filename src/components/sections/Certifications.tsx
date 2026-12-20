@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
-import { Code, Brain, Server } from 'lucide-react';
+import { Code, Brain, Server, Cloud } from 'lucide-react';
 import { CERTIFICATIONS } from '../../data/portfolio';
 import { SectionHeading, Reveal } from '../ui/Reveal';
 import { SpotlightCard } from '../ui/SpotlightCard';
 
-const ICONS: Record<string, any> = { code: Code, brain: Brain, server: Server };
+const ICONS: Record<string, any> = { code: Code, brain: Brain, server: Server, cloud: Cloud };
 
 const STYLES = [
   { accent: 'royal' as const, chip: 'from-royal-500/30 to-royal-700/10', ring: 'group-hover:border-royal-400/40', glow: 'shadow-glow' },

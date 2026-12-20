@@ -15,7 +15,7 @@ export function Experience() {
   return (
     <section id="experience" className="relative px-4 py-24">
       <div className="mx-auto max-w-[1280px]">
-        <SectionHeading eyebrow="Experience" title="Where I've built" subtitle="Professional and project leadership roles." />
+        <SectionHeading eyebrow="Experience" title="Where I've built" subtitle="Projects and the part I played in them." />
 
         <div className="relative mx-auto max-w-2xl space-y-5">
           <div className="absolute left-5 top-0 h-full w-px bg-gradient-to-b from-royal-500 via-accent-purple to-accent-cyan" />

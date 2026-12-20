@@ -28,7 +28,7 @@ My personal portfolio: a single-page site built with React, TypeScript and Tailw
 | Framer Motion | Reveal animations, pop-ups and tilt effects |
 | Lenis | Smooth scrolling |
 | React Hook Form + Zod | Contact form state and validation rules |
-| EmailJS | Sending contact messages without a back end |
+| EmailJS | Sending contact messages without a back end (optional) |
 | Lucide | Icons |
 | Vercel | Hosting, with a new deployment on every push to `main` |
 
@@ -79,7 +79,7 @@ npm run dev
 
 ### Contact form
 
-The form needs an [EmailJS](https://www.emailjs.com/) account to deliver messages. Put these in a `.env` file locally, and in the project's environment variables on Vercel. Without them the form can be tried out, but nothing is sent.
+With an [EmailJS](https://www.emailjs.com/) account, the form sends messages directly. Put these in a `.env` file locally, and in the project's environment variables on Vercel. Without them, the form opens the visitor's email app with the message already filled in.
 
 ```
 VITE_EMAILJS_SERVICE_ID=
